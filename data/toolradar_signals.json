@@ -1,6 +1,23 @@
 {
-  "generated_at_utc": "2026-11-28T11:43:36Z",
-  "signals": [],
+  "generated_at_utc": "2026-11-29T11:55:23Z",
+  "signals": [
+    {
+      "type": "NEW_TOOL",
+      "tool": "lab36-ooxml-package-structure-analysis",
+      "vendor": "abhinavkishor9",
+      "evidence": [
+        "https://github.com/abhinavkishor9/lab36-ooxml-package-structure-analysis"
+      ]
+    },
+    {
+      "type": "NEW_TOOL",
+      "tool": "sentinelAI-Security-platform",
+      "vendor": "kote028",
+      "evidence": [
+        "https://github.com/kote028/sentinelAI-Security-platform"
+      ]
+    }
+  ],
   "broken_links": [
     {
       "tool": "agv-project",

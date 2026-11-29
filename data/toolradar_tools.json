@@ -6054,6 +6054,47 @@
     }
   },
   {
+    "ToolName": "lab36-ooxml-package-structure-analysis",
+    "VendorOrganisation": "abhinavkishor9",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Static analysis of a synthetic DOCX/OOXML document, covering ZIP package structure, XML components, relationships, metadata, external links, embedded-object indicators, and evidence preservation.",
+    "VModelPhases": [
+      "Implementierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/abhinavkishor9/lab36-ooxml-package-structure-analysis",
+      "https://github.com/abhinavkishor9/lab36-ooxml-package-structure-analysis"
+    ],
+    "LastVerifiedDate": "2026-11-29",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "abhinavkishor9/lab36-ooxml-package-structure-analysis",
+      "url": "https://github.com/abhinavkishor9/lab36-ooxml-package-structure-analysis",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-11-29T08:13:09Z",
+      "created_at": "2026-11-29T06:36:56Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "lance-tools-simulation",
     "VendorOrganisation": "FadilBayanganxyz23",
     "ToolType": "Open Source",
@@ -12327,6 +12368,48 @@
       "Maturity": 2,
       "Integration": 1,
       "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "sentinelAI-Security-platform",
+    "VendorOrganisation": "kote028",
+    "ToolType": "Open Source",
+    "PrimaryUse": "SentinelAI embedded firmware security workbench with evidence-backed static analysis, ML triage and signed-update verification.",
+    "VModelPhases": [
+      "Implementierung",
+      "Safety & Security"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/kote028/sentinelAI-Security-platform",
+      "https://github.com/kote028/sentinelAI-Security-platform"
+    ],
+    "LastVerifiedDate": "2026-11-29",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "kote028/sentinelAI-Security-platform",
+      "url": "https://github.com/kote028/sentinelAI-Security-platform",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-11-28T18:56:30Z",
+      "created_at": "2026-11-28T18:45:50Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 3,
       "AuditTraceability": 1,
       "AIValue": 1,
       "TCO": 5,
