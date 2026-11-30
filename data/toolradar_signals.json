@@ -1,20 +1,20 @@
 {
-  "generated_at_utc": "2026-11-29T11:55:23Z",
+  "generated_at_utc": "2026-11-30T13:38:40Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "lab36-ooxml-package-structure-analysis",
-      "vendor": "abhinavkishor9",
+      "tool": "bridge-static-dynamic",
+      "vendor": "Mouatez",
       "evidence": [
-        "https://github.com/abhinavkishor9/lab36-ooxml-package-structure-analysis"
+        "https://github.com/Mouatez/bridge-static-dynamic"
       ]
     },
     {
       "type": "NEW_TOOL",
-      "tool": "sentinelAI-Security-platform",
-      "vendor": "kote028",
+      "tool": "laminarflow-SLIIT",
+      "vendor": "hamdhanhasmy",
       "evidence": [
-        "https://github.com/kote028/sentinelAI-Security-platform"
+        "https://github.com/hamdhanhasmy/laminarflow-SLIIT"
       ]
     }
   ],

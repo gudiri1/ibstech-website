@@ -1306,6 +1306,47 @@
     }
   },
   {
+    "ToolName": "bridge-static-dynamic",
+    "VendorOrganisation": "Mouatez",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Code and data: aligning static and dynamic Android malware analysis with contrastive text embeddings for cross-view forensic linking (TIFS submission)",
+    "VModelPhases": [
+      "Data/AI Lifecycle"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/Mouatez/bridge-static-dynamic",
+      "https://github.com/Mouatez/bridge-static-dynamic"
+    ],
+    "LastVerifiedDate": "2026-11-30",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "Mouatez/bridge-static-dynamic",
+      "url": "https://github.com/Mouatez/bridge-static-dynamic",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-11-30T07:21:03Z",
+      "created_at": "2026-11-30T06:18:20Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 2,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "buglens",
     "VendorOrganisation": "Icoder05",
     "ToolType": "Open Source",
@@ -6090,6 +6131,51 @@
       "EmbeddedFit": 2,
       "AuditTraceability": 1,
       "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "laminarflow-SLIIT",
+    "VendorOrganisation": "hamdhanhasmy",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Multi-agent AI that turns an unusual robot-joint sensor reading into an evidence-backed, safety-checked maintenance recommendation. Six specialised agents vs one general agent, with numerical tools, a fixed safety gate and human review. Simulation only. Team Laminar Flow, SLIIT · Innodata AI Catalyst '26.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "Implementierung",
+      "Integration & Test (Komponenten)",
+      "System Integration & Validierung",
+      "Safety & Security"
+    ],
+    "AIInvolvement": "assisted",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/hamdhanhasmy/laminarflow-SLIIT",
+      "https://github.com/hamdhanhasmy/laminarflow-SLIIT"
+    ],
+    "LastVerifiedDate": "2026-11-30",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "hamdhanhasmy/laminarflow-SLIIT",
+      "url": "https://github.com/hamdhanhasmy/laminarflow-SLIIT",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-11-29T18:13:30Z",
+      "created_at": "2026-11-19T04:46:54Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 2,
+      "AIValue": 3,
       "TCO": 5,
       "CommunitySupport": 1
     }
