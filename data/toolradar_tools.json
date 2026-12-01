@@ -2099,6 +2099,49 @@
     }
   },
   {
+    "ToolName": "coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide",
+    "VendorOrganisation": "remoniaperfumes9-eng",
+    "ToolType": "Open Source",
+    "PrimaryUse": "With robotics and physical AI funding reaching $97.3 billion in 2026, engineering teams and hardware builders juggle cloud simulation clusters, developer tools, and cross-border procurement—here is how CoreGold keeps multi-stream budgets separated.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "Implementierung",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide",
+      "https://app.coregold.io/signup?invite_code=ADvlj9b"
+    ],
+    "LastVerifiedDate": "2026-12-01",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide",
+      "url": "https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide",
+      "stars": 2,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-01T10:01:46Z",
+      "created_at": "2026-12-01T10:00:14Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 2,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "cortex-memory-budget",
     "VendorOrganisation": "embedded-pro",
     "ToolType": "Open Source",
@@ -5756,6 +5799,48 @@
     }
   },
   {
+    "ToolName": "interview-portfolio",
+    "VendorOrganisation": "Enzo-zhoug",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Three engineering case studies: local AI tooling, robot telemetry, and a cooking simulation engine.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/Enzo-zhoug/interview-portfolio",
+      "https://github.com/Enzo-zhoug/interview-portfolio"
+    ],
+    "LastVerifiedDate": "2026-12-01",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "Enzo-zhoug/interview-portfolio",
+      "url": "https://github.com/Enzo-zhoug/interview-portfolio",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-01T18:04:06Z",
+      "created_at": "2026-12-01T18:03:10Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "InverseKinematicsVisualizer",
     "VendorOrganisation": "Solid-V",
     "ToolType": "Open Source",
@@ -6509,6 +6594,48 @@
       "Maturity": 2,
       "Integration": 1,
       "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "LYRA-Open-Engineering-Directory",
+    "VendorOrganisation": "Yakhrevan",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Curated open-source engineering tools: CAD, EDA, CAE, 3D, robotics, simulation, AI world generation, licensing and Ubuntu support.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/Yakhrevan/LYRA-Open-Engineering-Directory",
+      "https://github.com/Yakhrevan/LYRA-Open-Engineering-Directory"
+    ],
+    "LastVerifiedDate": "2026-12-01",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "Yakhrevan/LYRA-Open-Engineering-Directory",
+      "url": "https://github.com/Yakhrevan/LYRA-Open-Engineering-Directory",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-01T18:24:43Z",
+      "created_at": "2026-11-30T19:47:08Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
       "AuditTraceability": 1,
       "AIValue": 1,
       "TCO": 5,
@@ -9837,6 +9964,50 @@
     }
   },
   {
+    "ToolName": "robodk-antigravity-copilot",
+    "VendorOrganisation": "Mr-Span",
+    "ToolType": "Open Source",
+    "PrimaryUse": "WIP: Local FastMCP server (33 tools) and official PySide6 RoboDK Add-in (.rdkp) for AI-assisted robot cell simulation, Pick & Place events, and offline programming.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "Implementierung",
+      "Integration & Test (Komponenten)",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "assisted",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/Mr-Span/robodk-antigravity-copilot",
+      "https://github.com/Mr-Span/robodk-antigravity-copilot"
+    ],
+    "LastVerifiedDate": "2026-12-01",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "Mr-Span/robodk-antigravity-copilot",
+      "url": "https://github.com/Mr-Span/robodk-antigravity-copilot",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-01T19:20:54Z",
+      "created_at": "2026-12-01T13:53:42Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 3,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "robograph",
     "VendorOrganisation": "lalitkumar790",
     "ToolType": "Open Source",
@@ -12212,6 +12383,48 @@
     }
   },
   {
+    "ToolName": "scene-atlas",
+    "VendorOrganisation": "khanshahid2022",
+    "ToolType": "Open Source",
+    "PrimaryUse": "A chronological map of tools and research for image/scan/prompt to editable 3D scenes for robot simulation.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/khanshahid2022/scene-atlas",
+      "https://github.com/khanshahid2022/scene-atlas"
+    ],
+    "LastVerifiedDate": "2026-12-01",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "khanshahid2022/scene-atlas",
+      "url": "https://github.com/khanshahid2022/scene-atlas",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-01T14:12:59Z",
+      "created_at": "2026-12-01T13:22:45Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "Seed_generation_tool",
     "VendorOrganisation": "Sane212",
     "ToolType": "Open Source",
@@ -14007,6 +14220,49 @@
       "Maturity": 2,
       "Integration": 2,
       "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "tumbller",
+    "VendorOrganisation": "jasoneplumb",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Elegoo Tumbller self-balancing robot: bare-metal ATmega328P firmware, simulation and host tooling",
+    "VModelPhases": [
+      "Architektur/Design",
+      "Integration & Test (Komponenten)",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/jasoneplumb/tumbller",
+      "https://github.com/jasoneplumb/tumbller"
+    ],
+    "LastVerifiedDate": "2026-12-01",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "jasoneplumb/tumbller",
+      "url": "https://github.com/jasoneplumb/tumbller",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "pushed_at": "2026-12-01T01:38:32Z",
+      "created_at": "2026-12-01T00:23:12Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 3,
       "AuditTraceability": 1,
       "AIValue": 1,
       "TCO": 5,

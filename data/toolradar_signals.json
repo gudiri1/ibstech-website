@@ -1,20 +1,52 @@
 {
-  "generated_at_utc": "2026-11-30T13:38:40Z",
+  "generated_at_utc": "2026-12-01T21:01:23Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "bridge-static-dynamic",
-      "vendor": "Mouatez",
+      "tool": "coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide",
+      "vendor": "remoniaperfumes9-eng",
       "evidence": [
-        "https://github.com/Mouatez/bridge-static-dynamic"
+        "https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide"
       ]
     },
     {
       "type": "NEW_TOOL",
-      "tool": "laminarflow-SLIIT",
-      "vendor": "hamdhanhasmy",
+      "tool": "interview-portfolio",
+      "vendor": "Enzo-zhoug",
       "evidence": [
-        "https://github.com/hamdhanhasmy/laminarflow-SLIIT"
+        "https://github.com/Enzo-zhoug/interview-portfolio"
+      ]
+    },
+    {
+      "type": "NEW_TOOL",
+      "tool": "LYRA-Open-Engineering-Directory",
+      "vendor": "Yakhrevan",
+      "evidence": [
+        "https://github.com/Yakhrevan/LYRA-Open-Engineering-Directory"
+      ]
+    },
+    {
+      "type": "NEW_TOOL",
+      "tool": "robodk-antigravity-copilot",
+      "vendor": "Mr-Span",
+      "evidence": [
+        "https://github.com/Mr-Span/robodk-antigravity-copilot"
+      ]
+    },
+    {
+      "type": "NEW_TOOL",
+      "tool": "scene-atlas",
+      "vendor": "khanshahid2022",
+      "evidence": [
+        "https://github.com/khanshahid2022/scene-atlas"
+      ]
+    },
+    {
+      "type": "NEW_TOOL",
+      "tool": "tumbller",
+      "vendor": "jasoneplumb",
+      "evidence": [
+        "https://github.com/jasoneplumb/tumbller"
       ]
     }
   ],
