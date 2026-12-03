@@ -1,52 +1,20 @@
 {
-  "generated_at_utc": "2026-12-01T21:01:23Z",
+  "generated_at_utc": "2026-12-03T02:13:43Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide",
-      "vendor": "remoniaperfumes9-eng",
+      "tool": "mars",
+      "vendor": "rock-simulation",
       "evidence": [
-        "https://github.com/remoniaperfumes9-eng/coregold-usdt-vcc-physical-ai-robotics-simulation-cloud-billing-guide"
+        "https://github.com/rock-simulation/mars"
       ]
     },
     {
       "type": "NEW_TOOL",
-      "tool": "interview-portfolio",
-      "vendor": "Enzo-zhoug",
+      "tool": "tp2_ws",
+      "vendor": "jalil1402",
       "evidence": [
-        "https://github.com/Enzo-zhoug/interview-portfolio"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "LYRA-Open-Engineering-Directory",
-      "vendor": "Yakhrevan",
-      "evidence": [
-        "https://github.com/Yakhrevan/LYRA-Open-Engineering-Directory"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "robodk-antigravity-copilot",
-      "vendor": "Mr-Span",
-      "evidence": [
-        "https://github.com/Mr-Span/robodk-antigravity-copilot"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "scene-atlas",
-      "vendor": "khanshahid2022",
-      "evidence": [
-        "https://github.com/khanshahid2022/scene-atlas"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "tumbller",
-      "vendor": "jasoneplumb",
-      "evidence": [
-        "https://github.com/jasoneplumb/tumbller"
+        "https://github.com/jalil1402/tp2_ws"
       ]
     }
   ],
