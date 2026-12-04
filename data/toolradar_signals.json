@@ -1,20 +1,20 @@
 {
-  "generated_at_utc": "2026-12-03T02:13:43Z",
+  "generated_at_utc": "2026-12-04T04:15:44Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "mars",
-      "vendor": "rock-simulation",
+      "tool": "modis-coldfire-re",
+      "vendor": "NotYourAvegereRed",
       "evidence": [
-        "https://github.com/rock-simulation/mars"
+        "https://github.com/NotYourAvegereRed/modis-coldfire-re"
       ]
     },
     {
       "type": "NEW_TOOL",
-      "tool": "tp2_ws",
-      "vendor": "jalil1402",
+      "tool": "static-malware-analysis-office-macro",
+      "vendor": "EstherCyberQ",
       "evidence": [
-        "https://github.com/jalil1402/tp2_ws"
+        "https://github.com/EstherCyberQ/static-malware-analysis-office-macro"
       ]
     }
   ],

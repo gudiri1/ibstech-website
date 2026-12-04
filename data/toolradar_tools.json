@@ -7691,6 +7691,47 @@
     }
   },
   {
+    "ToolName": "modis-coldfire-re",
+    "VendorOrganisation": "NotYourAvegereRed",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Embedded firmware analysis: static disassembly (Ghidra) and hardware recovery of Motorola ColdFire (m68k) diagnostic firmware - IPL/SPL boot chain, container & checksum structures, and an I2C RTC hardware fault.",
+    "VModelPhases": [
+      "Data/AI Lifecycle"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/NotYourAvegereRed/modis-coldfire-re",
+      "https://github.com/NotYourAvegereRed/modis-coldfire-re"
+    ],
+    "LastVerifiedDate": "2026-12-04",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "NotYourAvegereRed/modis-coldfire-re",
+      "url": "https://github.com/NotYourAvegereRed/modis-coldfire-re",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-04T04:12:29Z",
+      "created_at": "2026-12-04T04:12:23Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 3,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "mujoco-mcp-server",
     "VendorOrganisation": "Rongxuan-Zhou",
     "ToolType": "Open Source",
@@ -13545,6 +13586,47 @@
       "open_issues": 0,
       "pushed_at": "2026-11-26T17:51:28Z",
       "created_at": "2026-11-26T17:47:45Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "static-malware-analysis-office-macro",
+    "VendorOrganisation": "EstherCyberQ",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Academic malware analysis case study examining a phishing attachment, an embedded VBA downloader, and a related Python script using Detect It Easy, olevba, and VirusTotal.",
+    "VModelPhases": [
+      "Data/AI Lifecycle"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/EstherCyberQ/static-malware-analysis-office-macro",
+      "https://github.com/EstherCyberQ/static-malware-analysis-office-macro"
+    ],
+    "LastVerifiedDate": "2026-12-04",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "EstherCyberQ/static-malware-analysis-office-macro",
+      "url": "https://github.com/EstherCyberQ/static-malware-analysis-office-macro",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-03T13:28:20Z",
+      "created_at": "2026-12-03T13:21:08Z"
     },
     "Scores": {
       "Maturity": 2,
