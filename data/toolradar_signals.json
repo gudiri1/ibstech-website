@@ -1,20 +1,20 @@
 {
-  "generated_at_utc": "2026-12-04T04:15:44Z",
+  "generated_at_utc": "2026-12-05T11:56:11Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "modis-coldfire-re",
-      "vendor": "NotYourAvegereRed",
+      "tool": "kilo-builder",
+      "vendor": "HsucheChiang",
       "evidence": [
-        "https://github.com/NotYourAvegereRed/modis-coldfire-re"
+        "https://github.com/HsucheChiang/kilo-builder"
       ]
     },
     {
       "type": "NEW_TOOL",
-      "tool": "static-malware-analysis-office-macro",
-      "vendor": "EstherCyberQ",
+      "tool": "Static-Malware-Analysis",
+      "vendor": "hichamelbi",
       "evidence": [
-        "https://github.com/EstherCyberQ/static-malware-analysis-office-macro"
+        "https://github.com/hichamelbi/Static-Malware-Analysis"
       ]
     }
   ],

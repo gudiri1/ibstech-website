@@ -6053,6 +6053,47 @@
     }
   },
   {
+    "ToolName": "kilo-builder",
+    "VendorOrganisation": "HsucheChiang",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Portable, air-gapped embedded & RE toolchain for Kilo Code and OpenCode. Bundles Zig, LLDB, Ghidra, Clang, and static analysis CLIs.",
+    "VModelPhases": [
+      "Implementierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/HsucheChiang/kilo-builder",
+      "https://github.com/HsucheChiang/kilo-builder"
+    ],
+    "LastVerifiedDate": "2026-12-05",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "HsucheChiang/kilo-builder",
+      "url": "https://github.com/HsucheChiang/kilo-builder",
+      "stars": 4,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-05T01:01:33Z",
+      "created_at": "2026-11-29T05:47:50Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "kova-platform",
     "VendorOrganisation": "israel8787",
     "ToolType": "Open Source",
@@ -13586,6 +13627,48 @@
       "open_issues": 0,
       "pushed_at": "2026-11-26T17:51:28Z",
       "created_at": "2026-11-26T17:47:45Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "Static-Malware-Analysis",
+    "VendorOrganisation": "hichamelbi",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Static malware analysis of suspicious executables, focusing on file fingerprinting, PE structure, embedded strings, reverse engineering and threat identification.",
+    "VModelPhases": [
+      "Implementierung",
+      "Integration & Test (Komponenten)"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/hichamelbi/Static-Malware-Analysis",
+      "https://github.com/hichamelbi/Static-Malware-Analysis"
+    ],
+    "LastVerifiedDate": "2026-12-05",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "hichamelbi/Static-Malware-Analysis",
+      "url": "https://github.com/hichamelbi/Static-Malware-Analysis",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-04T17:30:14Z",
+      "created_at": "2026-12-04T16:07:35Z"
     },
     "Scores": {
       "Maturity": 2,
