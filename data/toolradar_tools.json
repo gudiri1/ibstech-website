@@ -9918,6 +9918,49 @@
     }
   },
   {
+    "ToolName": "revsuite",
+    "VendorOrganisation": "C0841t-81u3",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Unified C++17 reverse engineering workbench (CLI, interactive REPL shell & Dear ImGui GUI) for ELF/PE/Mach-O static analysis, multi-arch disassembly, CFG/XREF/function analysis, checksec security auditing, YARA-style signature scanning, embedded file carving, hex editing/patching, struct overlays, binary diffing, and HTML/JSON triage reporting.",
+    "VModelPhases": [
+      "Implementierung",
+      "Safety & Security",
+      "Documentation & Audit"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/C0841t-81u3/revsuite",
+      "https://github.com/C0841t-81u3/revsuite"
+    ],
+    "LastVerifiedDate": "2026-12-06",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "C0841t-81u3/revsuite",
+      "url": "https://github.com/C0841t-81u3/revsuite",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-05T21:24:14Z",
+      "created_at": "2026-12-05T21:20:49Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 2,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "riiico",
     "VendorOrganisation": "api-evangelist",
     "ToolType": "Open Source",

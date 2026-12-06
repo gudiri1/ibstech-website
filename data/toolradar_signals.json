@@ -1,20 +1,12 @@
 {
-  "generated_at_utc": "2026-12-05T11:56:11Z",
+  "generated_at_utc": "2026-12-06T11:53:04Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "kilo-builder",
-      "vendor": "HsucheChiang",
+      "tool": "revsuite",
+      "vendor": "C0841t-81u3",
       "evidence": [
-        "https://github.com/HsucheChiang/kilo-builder"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "Static-Malware-Analysis",
-      "vendor": "hichamelbi",
-      "evidence": [
-        "https://github.com/hichamelbi/Static-Malware-Analysis"
+        "https://github.com/C0841t-81u3/revsuite"
       ]
     }
   ],
