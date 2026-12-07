@@ -1,15 +1,6 @@
 {
-  "generated_at_utc": "2026-12-06T11:53:04Z",
-  "signals": [
-    {
-      "type": "NEW_TOOL",
-      "tool": "revsuite",
-      "vendor": "C0841t-81u3",
-      "evidence": [
-        "https://github.com/C0841t-81u3/revsuite"
-      ]
-    }
-  ],
+  "generated_at_utc": "2026-12-07T13:23:00Z",
+  "signals": [],
   "broken_links": [
     {
       "tool": "agv-project",
