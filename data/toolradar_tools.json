@@ -1306,6 +1306,48 @@
     }
   },
   {
+    "ToolName": "bras_robotique",
+    "VendorOrganisation": "neamima",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Client/server simulation of robotic arms sharing tools in a smart warehouse: C sockets, threads and mutexes",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/neamima/bras_robotique",
+      "https://github.com/neamima/bras_robotique"
+    ],
+    "LastVerifiedDate": "2026-12-08",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "neamima/bras_robotique",
+      "url": "https://github.com/neamima/bras_robotique",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-07T23:45:44Z",
+      "created_at": "2025-05-06T19:58:41Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "bridge-static-dynamic",
     "VendorOrganisation": "Mouatez",
     "ToolType": "Open Source",
