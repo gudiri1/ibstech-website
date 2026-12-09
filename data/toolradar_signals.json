@@ -1,15 +1,6 @@
 {
-  "generated_at_utc": "2026-12-08T14:24:15Z",
-  "signals": [
-    {
-      "type": "NEW_TOOL",
-      "tool": "bras_robotique",
-      "vendor": "neamima",
-      "evidence": [
-        "https://github.com/neamima/bras_robotique"
-      ]
-    }
-  ],
+  "generated_at_utc": "2026-12-09T16:41:41Z",
+  "signals": [],
   "broken_links": [
     {
       "tool": "agv-project",
