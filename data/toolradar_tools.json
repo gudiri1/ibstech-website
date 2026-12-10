@@ -4915,6 +4915,47 @@
     }
   },
   {
+    "ToolName": "fixpoint",
+    "VendorOrganisation": "yasaswinivardhireddy-png",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Agentic static analysis for C on Linux, kernel and embedded code: build capture (Make/Kbuild/cross), Clang front end, interprocedural taint, points-to and lifetime analysis, Z3 path feasibility, SARIF, and guarded LLM agents that triage, fix and validate findings (MCP).",
+    "VModelPhases": [
+      "Implementierung"
+    ],
+    "AIInvolvement": "assisted",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/yasaswinivardhireddy-png/fixpoint",
+      "https://github.com/yasaswinivardhireddy-png/fixpoint"
+    ],
+    "LastVerifiedDate": "2026-12-10",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "yasaswinivardhireddy-png/fixpoint",
+      "url": "https://github.com/yasaswinivardhireddy-png/fixpoint",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-10T14:06:27Z",
+      "created_at": "2026-12-10T13:33:30Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 2,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 3,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "franka_mujoco",
     "VendorOrganisation": "chuankepang",
     "ToolType": "Open Source",
