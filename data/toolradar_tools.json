@@ -3612,6 +3612,48 @@
     }
   },
   {
+    "ToolName": "embedded-dx-starter",
+    "VendorOrganisation": "aztechaz357",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Embedded C DX blueprint: 4-layer inverter simulator with TDD, coverage, static analysis and auto-generated docs",
+    "VModelPhases": [
+      "Implementierung",
+      "Integration & Test (Komponenten)"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/aztechaz357/embedded-dx-starter",
+      "https://aztechaz357.github.io/embedded-dx-starter/"
+    ],
+    "LastVerifiedDate": "2026-12-13",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "aztechaz357/embedded-dx-starter",
+      "url": "https://github.com/aztechaz357/embedded-dx-starter",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 34,
+      "pushed_at": "2026-12-13T16:29:13Z",
+      "created_at": "2026-12-13T13:46:44Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "embedded-firmware-analyzer",
     "VendorOrganisation": "makemk",
     "ToolType": "Open Source",
@@ -4665,6 +4707,48 @@
     }
   },
   {
+    "ToolName": "filescope",
+    "VendorOrganisation": "aitanibadova-commits",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Static analysis of suspicious files without executing them: VBA macro extraction (OLE2/OOXML), PDF JavaScript and embedded files, zip bombs, encoded PowerShell, PE/ELF. Parsers written from scratch and fuzzed.",
+    "VModelPhases": [
+      "Implementierung",
+      "Integration & Test (Komponenten)"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/aitanibadova-commits/filescope",
+      "https://github.com/aitanibadova-commits/filescope"
+    ],
+    "LastVerifiedDate": "2026-12-13",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "aitanibadova-commits/filescope",
+      "url": "https://github.com/aitanibadova-commits/filescope",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 1,
+      "pushed_at": "2026-12-13T10:23:35Z",
+      "created_at": "2026-12-13T09:15:23Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "Final-Degree-Project-Code",
     "VendorOrganisation": "pabloooduran",
     "ToolType": "Open Source",
@@ -4951,6 +5035,49 @@
       "EmbeddedFit": 2,
       "AuditTraceability": 1,
       "AIValue": 3,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "frames-to-fetch",
+    "VendorOrganisation": "imdsafi09",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Frames to Fetch: an open robotics course that starts with one coordinate frame and ends with a robot that maps a flat, plans its way and reaches for an object. Interactive tools, Python simulations, auto-checked exercises.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "Integration & Test (Komponenten)",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/imdsafi09/frames-to-fetch",
+      "https://imdsafi09.github.io/frames-to-fetch/"
+    ],
+    "LastVerifiedDate": "2026-12-13",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "imdsafi09/frames-to-fetch",
+      "url": "https://github.com/imdsafi09/frames-to-fetch",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-13T11:09:56Z",
+      "created_at": "2026-12-13T05:47:45Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
       "TCO": 5,
       "CommunitySupport": 1
     }
