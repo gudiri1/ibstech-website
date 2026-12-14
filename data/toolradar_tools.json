@@ -8871,6 +8871,47 @@
     }
   },
   {
+    "ToolName": "pdf-malware-analyzer-",
+    "VendorOrganisation": "shivharepranav41-boop",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Static PDF malware analysis toolkit in Python: metadata, JavaScript, embedded files, IOC extraction, risk scoring and reports.",
+    "VModelPhases": [
+      "Data/AI Lifecycle"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/shivharepranav41-boop/pdf-malware-analyzer-",
+      "https://github.com/shivharepranav41-boop/pdf-malware-analyzer-"
+    ],
+    "LastVerifiedDate": "2026-12-14",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "shivharepranav41-boop/pdf-malware-analyzer-",
+      "url": "https://github.com/shivharepranav41-boop/pdf-malware-analyzer-",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-14T12:39:20Z",
+      "created_at": "2026-12-14T12:33:00Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "PDF-Security-Kit-Nutter-tools-",
     "VendorOrganisation": "WAMUTITU610",
     "ToolType": "Open Source",

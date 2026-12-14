@@ -1,28 +1,12 @@
 {
-  "generated_at_utc": "2026-12-13T17:40:24Z",
+  "generated_at_utc": "2026-12-14T19:12:30Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "embedded-dx-starter",
-      "vendor": "aztechaz357",
+      "tool": "pdf-malware-analyzer-",
+      "vendor": "shivharepranav41-boop",
       "evidence": [
-        "https://github.com/aztechaz357/embedded-dx-starter"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "filescope",
-      "vendor": "aitanibadova-commits",
-      "evidence": [
-        "https://github.com/aitanibadova-commits/filescope"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "frames-to-fetch",
-      "vendor": "imdsafi09",
-      "evidence": [
-        "https://github.com/imdsafi09/frames-to-fetch"
+        "https://github.com/shivharepranav41-boop/pdf-malware-analyzer-"
       ]
     }
   ],
