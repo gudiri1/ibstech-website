@@ -15067,6 +15067,49 @@
     }
   },
   {
+    "ToolName": "unified-rua",
+    "VendorOrganisation": "Altman-conquer",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Project page for Unified-RUA — multimodal reasoning, tool use and continuous robot control in one generation stream. Includes interactive examples, simulation videos and the paper.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "Implementierung",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/Altman-conquer/unified-rua",
+      "https://altman-conquer.github.io/unified-rua/"
+    ],
+    "LastVerifiedDate": "2026-12-16",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "Altman-conquer/unified-rua",
+      "url": "https://github.com/Altman-conquer/unified-rua",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-16T14:19:32Z",
+      "created_at": "2026-12-16T10:23:57Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "unitree_go2w_ros2",
     "VendorOrganisation": "jj7258",
     "ToolType": "Open Source",
@@ -15610,6 +15653,48 @@
       "EmbeddedFit": 1,
       "AuditTraceability": 1,
       "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "wpilib-agent",
+    "VendorOrganisation": "SlushEE0",
+    "ToolType": "Open Source",
+    "PrimaryUse": "WPILib research, simulation, and robot software development tools",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "assisted",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/SlushEE0/wpilib-agent",
+      "https://github.com/SlushEE0/wpilib-agent"
+    ],
+    "LastVerifiedDate": "2026-12-16",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "SlushEE0/wpilib-agent",
+      "url": "https://github.com/SlushEE0/wpilib-agent",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-11T01:44:30Z",
+      "created_at": "2026-12-02T08:46:29Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 3,
       "TCO": 5,
       "CommunitySupport": 1
     }

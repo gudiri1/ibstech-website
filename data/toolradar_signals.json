@@ -1,6 +1,23 @@
 {
-  "generated_at_utc": "2026-12-15T23:03:16Z",
-  "signals": [],
+  "generated_at_utc": "2026-12-16T14:21:28Z",
+  "signals": [
+    {
+      "type": "NEW_TOOL",
+      "tool": "unified-rua",
+      "vendor": "Altman-conquer",
+      "evidence": [
+        "https://github.com/Altman-conquer/unified-rua"
+      ]
+    },
+    {
+      "type": "NEW_TOOL",
+      "tool": "wpilib-agent",
+      "vendor": "SlushEE0",
+      "evidence": [
+        "https://github.com/SlushEE0/wpilib-agent"
+      ]
+    }
+  ],
   "broken_links": [
     {
       "tool": "agv-project",
