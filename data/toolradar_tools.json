@@ -10646,6 +10646,48 @@
     }
   },
   {
+    "ToolName": "RoboShift",
+    "VendorOrganisation": "cyanseek",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Robot delivery simulator and benchmark for computer use and robot use agents (RUA). Test robotic order fulfillment in MuJoCo with desktop work orders, warehouse arm manipulation and proof of delivery. Should an agent retry after a tool timeout? Robotics simulation, Windows voice and MCP. 机器人智能体基准测试，电脑工单、仓储机械臂、移动机器人配送仿真。相机核验签收，检查超时重试会不会重复发货。",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "assisted",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/cyanseek/RoboShift",
+      "https://cyanseek.github.io/RoboShift/"
+    ],
+    "LastVerifiedDate": "2026-12-17",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "cyanseek/RoboShift",
+      "url": "https://github.com/cyanseek/RoboShift",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-16T18:02:33Z",
+      "created_at": "2026-12-16T11:32:20Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 3,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "robosimtools-mcp",
     "VendorOrganisation": "RahulRajelli",
     "ToolType": "Open Source",

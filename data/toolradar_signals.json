@@ -1,20 +1,12 @@
 {
-  "generated_at_utc": "2026-12-16T14:21:28Z",
+  "generated_at_utc": "2026-12-17T09:48:29Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "unified-rua",
-      "vendor": "Altman-conquer",
+      "tool": "RoboShift",
+      "vendor": "cyanseek",
       "evidence": [
-        "https://github.com/Altman-conquer/unified-rua"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "wpilib-agent",
-      "vendor": "SlushEE0",
-      "evidence": [
-        "https://github.com/SlushEE0/wpilib-agent"
+        "https://github.com/cyanseek/RoboShift"
       ]
     }
   ],
