@@ -1,15 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T09:48:29Z",
-  "signals": [
-    {
-      "type": "NEW_TOOL",
-      "tool": "RoboShift",
-      "vendor": "cyanseek",
-      "evidence": [
-        "https://github.com/cyanseek/RoboShift"
-      ]
-    }
-  ],
+  "generated_at_utc": "2026-12-18T09:34:52Z",
+  "signals": [],
   "broken_links": [
     {
       "tool": "agv-project",
