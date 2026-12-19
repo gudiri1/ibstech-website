@@ -5040,6 +5040,50 @@
     }
   },
   {
+    "ToolName": "Flapping-Wings",
+    "VendorOrganisation": "AlmostAPhysicist",
+    "ToolType": "Open Source",
+    "PrimaryUse": "This project is a 3D Rotation Simulation for Flying Insects and Flapping Robots using Quaternions and other Sophisticated Mathematical tools",
+    "VModelPhases": [
+      "Stakeholder Needs / System Requirements",
+      "Architektur/Design",
+      "Integration & Test (Komponenten)",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/AlmostAPhysicist/Flapping-Wings",
+      "https://github.com/AlmostAPhysicist/Flapping-Wings"
+    ],
+    "LastVerifiedDate": "2026-12-19",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "AlmostAPhysicist/Flapping-Wings",
+      "url": "https://github.com/AlmostAPhysicist/Flapping-Wings",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-19T07:01:50Z",
+      "created_at": "2025-06-02T03:39:08Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "frames-to-fetch",
     "VendorOrganisation": "imdsafi09",
     "ToolType": "Open Source",

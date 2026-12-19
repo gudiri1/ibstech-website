@@ -1,6 +1,15 @@
 {
-  "generated_at_utc": "2026-12-18T09:34:52Z",
-  "signals": [],
+  "generated_at_utc": "2026-12-19T09:12:06Z",
+  "signals": [
+    {
+      "type": "NEW_TOOL",
+      "tool": "Flapping-Wings",
+      "vendor": "AlmostAPhysicist",
+      "evidence": [
+        "https://github.com/AlmostAPhysicist/Flapping-Wings"
+      ]
+    }
+  ],
   "broken_links": [
     {
       "tool": "agv-project",
