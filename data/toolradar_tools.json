@@ -14482,6 +14482,49 @@
     }
   },
   {
+    "ToolName": "T-DAFE",
+    "VendorOrganisation": "chucuong25698",
+    "ToolType": "Open Source",
+    "PrimaryUse": "T-DAFE | Recoverable DAG decision memory for decentralized multi-robot frontier exploration. ROS 2 simulation and reproducibility tools.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "Integration & Test (Komponenten)",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/chucuong25698/T-DAFE",
+      "https://github.com/chucuong25698/T-DAFE"
+    ],
+    "LastVerifiedDate": "2026-12-22",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "chucuong25698/T-DAFE",
+      "url": "https://github.com/chucuong25698/T-DAFE",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-22T01:59:36Z",
+      "created_at": "2026-12-22T01:59:28Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 2,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "Tech-Art-Library-Unity",
     "VendorOrganisation": "Noah13s",
     "ToolType": "Open Source",
