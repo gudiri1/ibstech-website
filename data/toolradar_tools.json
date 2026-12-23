@@ -7779,6 +7779,48 @@
     }
   },
   {
+    "ToolName": "mint-simulator-objects",
+    "VendorOrganisation": "mintdotgg",
+    "ToolType": "Open Source",
+    "PrimaryUse": "33 objects for robot simulation as MJCF, URDF, OpenUSD and GLB: doors, drawers, appliances, plugs and tools with working joints, tested in MuJoCo and Isaac Sim. CC0.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/mintdotgg/mint-simulator-objects",
+      "https://mint.gg/made-to-order"
+    ],
+    "LastVerifiedDate": "2026-12-23",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "mintdotgg/mint-simulator-objects",
+      "url": "https://github.com/mintdotgg/mint-simulator-objects",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-23T06:42:21Z",
+      "created_at": "2026-12-23T03:11:51Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "mkdbg",
     "VendorOrganisation": "illusional-micropogonias93",
     "ToolType": "Open Source",
@@ -8020,6 +8062,48 @@
       "Maturity": 2,
       "Integration": 1,
       "EmbeddedFit": 3,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "MT-Alphacore-Ektro",
+    "VendorOrganisation": "MooreThreads",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Ektro-powered physics simulation with IPC and MPM for solids, XPBD for cloth, DFSPH for fluids, and robotics tools for kinematics and navigation. Supports CPU, MUSA, and Vulkan backends.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/MooreThreads/MT-Alphacore-Ektro",
+      "https://github.com/MooreThreads/MT-Alphacore-Ektro"
+    ],
+    "LastVerifiedDate": "2026-12-23",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "MooreThreads/MT-Alphacore-Ektro",
+      "url": "https://github.com/MooreThreads/MT-Alphacore-Ektro",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-23T07:50:18Z",
+      "created_at": "2026-12-22T06:36:04Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
       "AuditTraceability": 1,
       "AIValue": 1,
       "TCO": 5,
@@ -9966,6 +10050,47 @@
     }
   },
   {
+    "ToolName": "RAG_ChatBot",
+    "VendorOrganisation": "jayabarathi06",
+    "ToolType": "Open Source",
+    "PrimaryUse": " Transform static PDF documents into interactive AI conversations. Leverage RAG, vector embeddings and Gemini AI to retrieve relevant information. Simplify document analysis with intelligent, context-aware responses.",
+    "VModelPhases": [
+      "Data/AI Lifecycle"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/jayabarathi06/RAG_ChatBot",
+      "https://github.com/jayabarathi06/RAG_ChatBot"
+    ],
+    "LastVerifiedDate": "2026-12-23",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "jayabarathi06/RAG_ChatBot",
+      "url": "https://github.com/jayabarathi06/RAG_ChatBot",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-23T05:24:23Z",
+      "created_at": "2026-12-23T05:24:01Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "RBL-Card-Limit-Increase-Investigation",
     "VendorOrganisation": "ashrithpeechara",
     "ToolType": "Open Source",
@@ -11232,6 +11357,48 @@
       "EmbeddedFit": 1,
       "AuditTraceability": 1,
       "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "Robotic-Agent-",
+    "VendorOrganisation": "Bharathtammi",
+    "ToolType": "Open Source",
+    "PrimaryUse": "LLM agent that operates a mobile robot through typed tool interfaces, with an evaluation harness for simulation and ROS2.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "assisted",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/Bharathtammi/Robotic-Agent-",
+      "https://github.com/Bharathtammi/Robotic-Agent-"
+    ],
+    "LastVerifiedDate": "2026-12-23",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "Bharathtammi/Robotic-Agent-",
+      "url": "https://github.com/Bharathtammi/Robotic-Agent-",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-23T00:33:09Z",
+      "created_at": "2026-12-23T00:27:54Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 3,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 3,
       "TCO": 5,
       "CommunitySupport": 1
     }
