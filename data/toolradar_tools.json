@@ -1974,6 +1974,48 @@
     }
   },
   {
+    "ToolName": "codelens",
+    "VendorOrganisation": "markbac",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Static analysis, architecture recovery and quality gates for embedded C and Python",
+    "VModelPhases": [
+      "Architektur/Design",
+      "Implementierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/markbac/codelens",
+      "https://github.com/markbac/codelens"
+    ],
+    "LastVerifiedDate": "2026-12-24",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "markbac/codelens",
+      "url": "https://github.com/markbac/codelens",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 2,
+      "pushed_at": "2026-12-24T06:23:20Z",
+      "created_at": "2026-12-24T06:04:59Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "Collision-Expansion-Viewer",
     "VendorOrganisation": "a-710",
     "ToolType": "Open Source",

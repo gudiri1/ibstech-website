@@ -1,36 +1,12 @@
 {
-  "generated_at_utc": "2026-12-23T09:57:53Z",
+  "generated_at_utc": "2026-12-24T10:21:29Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "mint-simulator-objects",
-      "vendor": "mintdotgg",
+      "tool": "codelens",
+      "vendor": "markbac",
       "evidence": [
-        "https://github.com/mintdotgg/mint-simulator-objects"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "MT-Alphacore-Ektro",
-      "vendor": "MooreThreads",
-      "evidence": [
-        "https://github.com/MooreThreads/MT-Alphacore-Ektro"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "RAG_ChatBot",
-      "vendor": "jayabarathi06",
-      "evidence": [
-        "https://github.com/jayabarathi06/RAG_ChatBot"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "Robotic-Agent-",
-      "vendor": "Bharathtammi",
-      "evidence": [
-        "https://github.com/Bharathtammi/Robotic-Agent-"
+        "https://github.com/markbac/codelens"
       ]
     }
   ],
