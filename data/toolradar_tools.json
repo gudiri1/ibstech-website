@@ -715,6 +715,48 @@
     }
   },
   {
+    "ToolName": "ARGUS-LiDAR-Toolkit",
+    "VendorOrganisation": "omkardharwadkar0106",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Open-source LiDAR simulation and reactive navigation toolkit for robotics education.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/omkardharwadkar0106/ARGUS-LiDAR-Toolkit",
+      "https://github.com/omkardharwadkar0106/ARGUS-LiDAR-Toolkit"
+    ],
+    "LastVerifiedDate": "2026-12-25",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "omkardharwadkar0106/ARGUS-LiDAR-Toolkit",
+      "url": "https://github.com/omkardharwadkar0106/ARGUS-LiDAR-Toolkit",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-25T09:48:13Z",
+      "created_at": "2026-12-25T09:38:30Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "armlock",
     "VendorOrganisation": "praveenjoshi01",
     "ToolType": "Open Source",
