@@ -1,12 +1,28 @@
 {
-  "generated_at_utc": "2026-12-25T10:30:06Z",
+  "generated_at_utc": "2026-12-26T09:57:21Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "ARGUS-LiDAR-Toolkit",
-      "vendor": "omkardharwadkar0106",
+      "tool": "EmbedPilot",
+      "vendor": "rgw5267",
       "evidence": [
-        "https://github.com/omkardharwadkar0106/ARGUS-LiDAR-Toolkit"
+        "https://github.com/rgw5267/EmbedPilot"
+      ]
+    },
+    {
+      "type": "NEW_TOOL",
+      "tool": "embodiedpilot",
+      "vendor": "watsonctl",
+      "evidence": [
+        "https://github.com/watsonctl/embodiedpilot"
+      ]
+    },
+    {
+      "type": "NEW_TOOL",
+      "tool": "vla-sim",
+      "vendor": "advayc",
+      "evidence": [
+        "https://github.com/advayc/vla-sim"
       ]
     }
   ],

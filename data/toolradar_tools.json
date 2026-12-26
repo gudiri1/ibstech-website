@@ -4289,6 +4289,47 @@
     }
   },
   {
+    "ToolName": "EmbedPilot",
+    "VendorOrganisation": "rgw5267",
+    "ToolType": "Open Source",
+    "PrimaryUse": "EmbedPilot: AI-first embedded debugging closed-loop tool (J-Link / CMSIS-DAP, RTT/UART, fault diagnosis, multi-RTOS task awareness, CLI + Skill)",
+    "VModelPhases": [
+      "Data/AI Lifecycle"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/rgw5267/EmbedPilot",
+      "https://github.com/rgw5267/EmbedPilot"
+    ],
+    "LastVerifiedDate": "2026-12-26",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded rtos tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "rgw5267/EmbedPilot",
+      "url": "https://github.com/rgw5267/EmbedPilot",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-26T07:18:52Z",
+      "created_at": "2026-12-26T04:14:07Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 3,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "EmbedSentinel",
     "VendorOrganisation": "Sydthewhistler",
     "ToolType": "Open Source",
@@ -4324,6 +4365,49 @@
       "Maturity": 2,
       "Integration": 1,
       "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 3,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "embodiedpilot",
+    "VendorOrganisation": "watsonctl",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Reproducible release-regression tool for robot-agent lost-reply fault recovery (local RoboSuite simulation)",
+    "VModelPhases": [
+      "Architektur/Design",
+      "Integration & Test (Komponenten)",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "assisted",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/watsonctl/embodiedpilot",
+      "https://github.com/watsonctl/embodiedpilot"
+    ],
+    "LastVerifiedDate": "2026-12-26",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "watsonctl/embodiedpilot",
+      "url": "https://github.com/watsonctl/embodiedpilot",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-26T03:59:02Z",
+      "created_at": "2026-12-26T03:57:33Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
       "AuditTraceability": 1,
       "AIValue": 3,
       "TCO": 5,
@@ -15700,6 +15784,48 @@
       "EmbeddedFit": 2,
       "AuditTraceability": 1,
       "AIValue": 5,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "vla-sim",
+    "VendorOrganisation": "advayc",
+    "ToolType": "Open Source",
+    "PrimaryUse": "VLA robotics simulation tool",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/advayc/vla-sim",
+      "https://robots.advay.ca"
+    ],
+    "LastVerifiedDate": "2026-12-26",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "advayc/vla-sim",
+      "url": "https://github.com/advayc/vla-sim",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 7,
+      "pushed_at": "2026-12-26T09:36:50Z",
+      "created_at": "2026-12-25T23:56:21Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
       "TCO": 5,
       "CommunitySupport": 1
     }
