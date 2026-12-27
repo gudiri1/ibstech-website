@@ -5800,6 +5800,47 @@
     }
   },
   {
+    "ToolName": "Go-Based-Custom-AsyncRAT-with-RedLine-Stealer-OneDrive-Masquerading-Defender-Evasion-Cookie-Theft",
+    "VendorOrganisation": "kaandemir993",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Static and dynamic malware analysis of a customized Go-based AsyncRAT variant masquerading as OneDrive.exe with embedded RedLine Stealer cookie-harvesting capabilities, Windows Defender (MpCmdRun.exe) interaction, scheduled-task persistence, and C2 infrastructure tied to nxbase.im (Adaptix C2).",
+    "VModelPhases": [
+      "Data/AI Lifecycle"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/kaandemir993/Go-Based-Custom-AsyncRAT-with-RedLine-Stealer-OneDrive-Masquerading-Defender-Evasion-Cookie-Theft",
+      "https://github.com/kaandemir993/Go-Based-Custom-AsyncRAT-with-RedLine-Stealer-OneDrive-Masquerading-Defender-Evasion-Cookie-Theft"
+    ],
+    "LastVerifiedDate": "2026-12-27",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "kaandemir993/Go-Based-Custom-AsyncRAT-with-RedLine-Stealer-OneDrive-Masquerading-Defender-Evasion-Cookie-Theft",
+      "url": "https://github.com/kaandemir993/Go-Based-Custom-AsyncRAT-with-RedLine-Stealer-OneDrive-Masquerading-Defender-Evasion-Cookie-Theft",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-26T14:41:32Z",
+      "created_at": "2026-12-26T14:05:46Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "Graph-Tree-Generator-for-LLMs",
     "VendorOrganisation": "duftcola-dev",
     "ToolType": "Open Source",
@@ -12286,6 +12327,49 @@
       "EmbeddedFit": 1,
       "AuditTraceability": 1,
       "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "robots-and-others",
+    "VendorOrganisation": "xinzixinzixinzi",
+    "ToolType": "Open Source",
+    "PrimaryUse": "MuJoCo robot simulation archive: six-axis arm demo, Unitree Go2 gait demo, and curated training/tooling sources.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung",
+      "Data/AI Lifecycle"
+    ],
+    "AIInvolvement": "core",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/xinzixinzixinzi/robots-and-others",
+      "https://github.com/xinzixinzixinzi/robots-and-others"
+    ],
+    "LastVerifiedDate": "2026-12-27",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "xinzixinzixinzi/robots-and-others",
+      "url": "https://github.com/xinzixinzixinzi/robots-and-others",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-26T11:43:36Z",
+      "created_at": "2026-12-26T11:41:13Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 5,
       "TCO": 5,
       "CommunitySupport": 1
     }
