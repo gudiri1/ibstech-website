@@ -10760,6 +10760,49 @@
     }
   },
   {
+    "ToolName": "robo-studio",
+    "VendorOrganisation": "AxelWol",
+    "ToolType": "Open Source",
+    "PrimaryUse": "A simple 3D simulation and programing tool for a robot arm (braccio) in Rust",
+    "VModelPhases": [
+      "Architektur/Design",
+      "Integration & Test (Komponenten)",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/AxelWol/robo-studio",
+      "https://github.com/AxelWol/robo-studio"
+    ],
+    "LastVerifiedDate": "2026-12-28",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "AxelWol/robo-studio",
+      "url": "https://github.com/AxelWol/robo-studio",
+      "stars": 1,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-28T11:07:34Z",
+      "created_at": "2026-12-28T09:34:34Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "robodk-antigravity-copilot",
     "VendorOrganisation": "Mr-Span",
     "ToolType": "Open Source",
