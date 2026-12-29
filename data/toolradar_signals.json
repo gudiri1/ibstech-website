@@ -1,12 +1,20 @@
 {
-  "generated_at_utc": "2026-12-28T11:28:22Z",
+  "generated_at_utc": "2026-12-29T10:56:56Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "robo-studio",
-      "vendor": "AxelWol",
+      "tool": "23889-shootertest",
+      "vendor": "crazycircuitsrobotics-sketch",
       "evidence": [
-        "https://github.com/AxelWol/robo-studio"
+        "https://github.com/crazycircuitsrobotics-sketch/23889-shootertest"
+      ]
+    },
+    {
+      "type": "NEW_TOOL",
+      "tool": "embedded-development",
+      "vendor": "mortal-dragon-king",
+      "evidence": [
+        "https://github.com/mortal-dragon-king/embedded-development"
       ]
     }
   ],

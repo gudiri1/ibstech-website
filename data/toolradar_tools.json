@@ -41,6 +41,49 @@
     }
   },
   {
+    "ToolName": "23889-shootertest",
+    "VendorOrganisation": "crazycircuitsrobotics-sketch",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Shooter Hood Simulator — free shooter hood and flywheel simulation and statistics tool for robotics teams. Made by Crazy Circuits 23889",
+    "VModelPhases": [
+      "Architektur/Design",
+      "Integration & Test (Komponenten)",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/crazycircuitsrobotics-sketch/23889-shootertest",
+      "https://github.com/crazycircuitsrobotics-sketch/23889-shootertest"
+    ],
+    "LastVerifiedDate": "2026-12-29",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "crazycircuitsrobotics-sketch/23889-shootertest",
+      "url": "https://github.com/crazycircuitsrobotics-sketch/23889-shootertest",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-29T03:07:48Z",
+      "created_at": "2026-12-29T03:02:17Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "3544-FRC-Toolkit",
     "VendorOrganisation": "Spartiates-3544",
     "ToolType": "Open Source",
@@ -3646,6 +3689,47 @@
       "Maturity": 2,
       "Integration": 1,
       "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "embedded-development",
+    "VendorOrganisation": "mortal-dragon-king",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Full-stack Electronics & Embedded Systems knowledge base — covering Circuit Analysis, Analog/Digital Electronics, Signals & Systems, Embedded C, 51/STM32/ESP32, RTOS, modular drivers, host tools, and debugging logs.",
+    "VModelPhases": [
+      "Integration & Test (Komponenten)"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/mortal-dragon-king/embedded-development",
+      "https://github.com/mortal-dragon-king/embedded-development"
+    ],
+    "LastVerifiedDate": "2026-12-29",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded rtos tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "mortal-dragon-king/embedded-development",
+      "url": "https://github.com/mortal-dragon-king/embedded-development",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-29T10:33:45Z",
+      "created_at": "2026-12-29T10:12:05Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 4,
       "AuditTraceability": 1,
       "AIValue": 1,
       "TCO": 5,
