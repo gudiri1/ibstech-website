@@ -1641,6 +1641,48 @@
     }
   },
   {
+    "ToolName": "CINDY",
+    "VendorOrganisation": "Bin2Own",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Accelerating Command Injection Vulnerability Discovery in Embedded Firmware with Static Backtracking Analysis",
+    "VModelPhases": [
+      "Integration & Test (Komponenten)",
+      "Safety & Security"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/Bin2Own/CINDY",
+      "https://github.com/Bin2Own/CINDY"
+    ],
+    "LastVerifiedDate": "2026-12-30",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "Bin2Own/CINDY",
+      "url": "https://github.com/Bin2Own/CINDY",
+      "stars": 7,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-29T13:48:31Z",
+      "created_at": "2022-10-13T02:02:51Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 3,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "ClaudeRTOS-Insight",
     "VendorOrganisation": "xogizmft32",
     "ToolType": "Open Source",
@@ -2219,6 +2261,47 @@
       "Integration": 2,
       "EmbeddedFit": 1,
       "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "ContextLedger",
+    "VendorOrganisation": "OMDATTA",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Estimates whether a news article resembles known reliable or misleading examples. TF-IDF + linguistic features + transformer-embedding comparison, source/topic leakage analysis, class imbalance, Platt calibration, explainable highlights. Static, Vercel-ready site.",
+    "VModelPhases": [
+      "Data/AI Lifecycle"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/OMDATTA/ContextLedger",
+      "https://fake-news-misinformation-detector.vercel.app"
+    ],
+    "LastVerifiedDate": "2026-12-30",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'embedded static analysis'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "OMDATTA/ContextLedger",
+      "url": "https://github.com/OMDATTA/ContextLedger",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-30T06:27:58Z",
+      "created_at": "2026-10-20T07:09:58Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 2,
       "AIValue": 1,
       "TCO": 5,
       "CommunitySupport": 1

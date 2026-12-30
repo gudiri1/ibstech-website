@@ -1,20 +1,20 @@
 {
-  "generated_at_utc": "2026-12-29T10:56:56Z",
+  "generated_at_utc": "2026-12-30T10:44:02Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "23889-shootertest",
-      "vendor": "crazycircuitsrobotics-sketch",
+      "tool": "CINDY",
+      "vendor": "Bin2Own",
       "evidence": [
-        "https://github.com/crazycircuitsrobotics-sketch/23889-shootertest"
+        "https://github.com/Bin2Own/CINDY"
       ]
     },
     {
       "type": "NEW_TOOL",
-      "tool": "embedded-development",
-      "vendor": "mortal-dragon-king",
+      "tool": "ContextLedger",
+      "vendor": "OMDATTA",
       "evidence": [
-        "https://github.com/mortal-dragon-king/embedded-development"
+        "https://github.com/OMDATTA/ContextLedger"
       ]
     }
   ],
