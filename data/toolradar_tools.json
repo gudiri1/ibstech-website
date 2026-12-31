@@ -8742,6 +8742,48 @@
     }
   },
   {
+    "ToolName": "nibo-simulator",
+    "VendorOrganisation": "wnzid",
+    "ToolType": "Open Source",
+    "PrimaryUse": "A C++20 and Qt 6 robotics simulator for the NIBO Burger, featuring interactive 3D simulation, firmware execution, sensor modelling, maze navigation and debugging tools.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/wnzid/nibo-simulator",
+      "https://github.com/wnzid/nibo-simulator"
+    ],
+    "LastVerifiedDate": "2026-12-31",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "wnzid/nibo-simulator",
+      "url": "https://github.com/wnzid/nibo-simulator",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-30T14:28:54Z",
+      "created_at": "2026-12-30T14:28:31Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 2,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "nlp-static-embeddings-similarity",
     "VendorOrganisation": "mahmutozkizilcik",
     "ToolType": "Open Source",

@@ -1,20 +1,12 @@
 {
-  "generated_at_utc": "2026-12-30T10:44:02Z",
+  "generated_at_utc": "2026-12-31T10:53:40Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "CINDY",
-      "vendor": "Bin2Own",
+      "tool": "nibo-simulator",
+      "vendor": "wnzid",
       "evidence": [
-        "https://github.com/Bin2Own/CINDY"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "ContextLedger",
-      "vendor": "OMDATTA",
-      "evidence": [
-        "https://github.com/OMDATTA/ContextLedger"
+        "https://github.com/wnzid/nibo-simulator"
       ]
     }
   ],
