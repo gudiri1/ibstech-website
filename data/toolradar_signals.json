@@ -1,12 +1,20 @@
 {
-  "generated_at_utc": "2026-12-31T10:53:40Z",
+  "generated_at_utc": "2027-01-01T11:02:20Z",
   "signals": [
     {
       "type": "NEW_TOOL",
-      "tool": "nibo-simulator",
-      "vendor": "wnzid",
+      "tool": "ATLAS",
+      "vendor": "ethangomez115-crypto",
       "evidence": [
-        "https://github.com/wnzid/nibo-simulator"
+        "https://github.com/ethangomez115-crypto/ATLAS"
+      ]
+    },
+    {
+      "type": "NEW_TOOL",
+      "tool": "mycobot-280-ros2-digital-twin",
+      "vendor": "Esabramowitz",
+      "evidence": [
+        "https://github.com/Esabramowitz/mycobot-280-ros2-digital-twin"
       ]
     }
   ],

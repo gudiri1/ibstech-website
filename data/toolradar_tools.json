@@ -885,6 +885,48 @@
     }
   },
   {
+    "ToolName": "ATLAS",
+    "VendorOrganisation": "ethangomez115-crypto",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Educational autonomous-agent and robotics simulation lab — a modular Python project for planning, tool use, and safe simulated actions.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "assisted",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/ethangomez115-crypto/ATLAS",
+      "https://github.com/ethangomez115-crypto/ATLAS"
+    ],
+    "LastVerifiedDate": "2027-01-01",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "ethangomez115-crypto/ATLAS",
+      "url": "https://github.com/ethangomez115-crypto/ATLAS",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-31T15:40:58Z",
+      "created_at": "2026-12-31T15:40:33Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 1,
+      "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 3,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
     "ToolName": "Auto-DigitalTwins",
     "VendorOrganisation": "rayhan3333",
     "ToolType": "Open Source",
@@ -8606,6 +8648,48 @@
       "Maturity": 2,
       "Integration": 1,
       "EmbeddedFit": 1,
+      "AuditTraceability": 1,
+      "AIValue": 1,
+      "TCO": 5,
+      "CommunitySupport": 1
+    }
+  },
+  {
+    "ToolName": "mycobot-280-ros2-digital-twin",
+    "VendorOrganisation": "Esabramowitz",
+    "ToolType": "Open Source",
+    "PrimaryUse": "Development of a myCobot 280 robotic arm digital twin using ROS 2 Jazzy, URDF/Xacro, RViz, and robotic simulation tools.",
+    "VModelPhases": [
+      "Architektur/Design",
+      "System Integration & Validierung"
+    ],
+    "AIInvolvement": "none",
+    "Classification": "Assess",
+    "EvidenceLinks": [
+      "https://github.com/Esabramowitz/mycobot-280-ros2-digital-twin",
+      "https://github.com/Esabramowitz/mycobot-280-ros2-digital-twin"
+    ],
+    "LastVerifiedDate": "2027-01-01",
+    "UpdateSignal": [
+      "GitHubReleases"
+    ],
+    "RiskFlags": [
+      "Unvalidated (auto-discovered)"
+    ],
+    "Notes": "Discovered via GitHub search query: 'robotics simulation tool'. Scores are heuristic.",
+    "Repo": {
+      "full_name": "Esabramowitz/mycobot-280-ros2-digital-twin",
+      "url": "https://github.com/Esabramowitz/mycobot-280-ros2-digital-twin",
+      "stars": 0,
+      "forks": 0,
+      "open_issues": 0,
+      "pushed_at": "2026-12-31T20:26:10Z",
+      "created_at": "2026-12-31T19:29:18Z"
+    },
+    "Scores": {
+      "Maturity": 2,
+      "Integration": 3,
+      "EmbeddedFit": 2,
       "AuditTraceability": 1,
       "AIValue": 1,
       "TCO": 5,
