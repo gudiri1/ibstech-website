@@ -1,23 +1,6 @@
 {
-  "generated_at_utc": "2027-01-01T11:02:20Z",
-  "signals": [
-    {
-      "type": "NEW_TOOL",
-      "tool": "ATLAS",
-      "vendor": "ethangomez115-crypto",
-      "evidence": [
-        "https://github.com/ethangomez115-crypto/ATLAS"
-      ]
-    },
-    {
-      "type": "NEW_TOOL",
-      "tool": "mycobot-280-ros2-digital-twin",
-      "vendor": "Esabramowitz",
-      "evidence": [
-        "https://github.com/Esabramowitz/mycobot-280-ros2-digital-twin"
-      ]
-    }
-  ],
+  "generated_at_utc": "2027-01-02T10:21:51Z",
+  "signals": [],
   "broken_links": [
     {
       "tool": "agv-project",
